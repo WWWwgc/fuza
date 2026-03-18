@@ -1,0 +1,8 @@
+Save Format v3.0(19990112)
+@begin Targets
+ 0 "t1\\t1.pbt";
+ 1 "t2\\t2.pbt";
+@end;
+DefaultTarget "t1\\t1.pbt";
+DefaultExportEncode "UTF-8";
+DefaultRemoteTarget "t1\\t1.pbt";
